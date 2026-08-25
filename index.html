@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Carretilla Favorita | El Auténtico Sabor Callejero Gourmet</title>
+    <meta name="description" content="Los mejores anticuchos al carbón, salchipapas monstruosas, pollo broaster ultra crujiente y picarones tradicionales de Lima. Pide directo por WhatsApp con delivery rápido.">
+    <meta name="keywords" content="anticuchos lima, salchipapa gourmet, pollo broaster, picarones, tu carretilla favorita, comida callejera peruana, delivery carretilla">
+    <meta name="theme-color" content="#FF5E00">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tu Carretilla Favorita | El Auténtico Sabor Callejero">
+    <meta property="og:description" content="Anticuchos al carbón, salchipapas monstruosas, broaster crocante y picarones tradicionales. Pide online por WhatsApp.">
+    <meta property="og:image" content="assets/images/hero.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍢</text></svg>">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#inicio" class="brand-logo">
+                <div class="brand-icon-wrap">
+                    🔥
+                </div>
+                <div class="brand-text-wrap">
+                    <span class="brand-name">Tu Carretilla <span class="text-gradient">Favorita</span></span>
+                    <span class="brand-subtitle">Brasas & Sabor Callejero</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#promos" class="nav-link">Promociones</a></li>
+                    <li><a href="#menu" class="nav-link">Carta Digital</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#delivery" class="nav-link">Delivery & Zonas</a></li>
+                    <li><a href="#opiniones" class="nav-link">Opiniones</a></li>
+                    <li><a href="#faq" class="nav-link">Preguntas</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="nav-status-badge" id="nav-schedule-badge">
+                    <span class="status-dot"></span>
+                    <span id="nav-status-text">Abierto Ahora</span>
+                </div>
+
+                <button class="nav-cart-btn" id="open-cart-btn" aria-label="Abrir Carrito">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count" id="cart-badge">0</span>
+                </button>
+
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav-menu" id="mobile-nav-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="#inicio" class="mobile-nav-link">Inicio</a></li>
+                <li><a href="#promos" class="mobile-nav-link">Promociones</a></li>
+                <li><a href="#menu" class="mobile-nav-link">Carta Digital</a></li>
+                <li><a href="#nosotros" class="mobile-nav-link">Nosotros</a></li>
+                <li><a href="#delivery" class="mobile-nav-link">Delivery & Zonas</a></li>
+                <li><a href="#opiniones" class="mobile-nav-link">Opiniones</a></li>
+                <li><a href="#faq" class="mobile-nav-link">Preguntas</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="badge-tag pulse">
+                    🔥 Tradición Criolla & Fuego Gourmet
+                </div>
+                <h1 class="hero-title">
+                    El auténtico sabor <span class="text-gradient-flame">callejero</span> que conquistó tu corazón.
+                </h1>
+                <p class="hero-description">
+                    Anticuchos marinados 24h al carbón de algarrobo, salchipapas monstruosas con cremas ilimitadas, pollo broaster ultra crujiente y picarones calientitos en miel de higo.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#menu" class="btn btn-primary">
+                        <i class="fa-solid fa-utensils"></i> Explorar la Carta
+                    </a>
+                    <button class="btn btn-whatsapp" id="hero-direct-whatsapp-btn">
+                        <i class="fa-brands fa-whatsapp"></i> Pedir por WhatsApp
+                    </button>
+                </div>
+
+                <div class="hero-highlights">
+                    <div class="highlight-item">
+                        <span class="highlight-icon">⚡</span>
+                        <div>
+                            <div class="highlight-title">25 - 35 Min</div>
+                            <div class="highlight-subtitle">Tiempo promedio</div>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon">🌶️</span>
+                        <div>
+                            <div class="highlight-title">Cremas Ilimitadas</div>
+                            <div class="highlight-subtitle">Recetas de la casa</div>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon">⭐</span>
+                        <div>
+                            <div class="highlight-title">4.9 / 5.0</div>
+                            <div class="highlight-subtitle">+1,500 Calificaciones</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/hero.jpg" alt="Anticuchos y platos peruanos en Tu Carretilla Favorita" class="hero-main-img">
+                </div>
+
+                <!-- Floating Badges -->
+                <div class="floating-card floating-card-1">
+                    <div class="floating-icon fire">🍢</div>
+                    <div class="floating-info">
+                        <h5>Anticuchos al Carbón</h5>
+                        <p>100% Corazón tierno marinado</p>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-card-2">
+                    <div class="floating-icon star">⭐</div>
+                    <div class="floating-info">
+                        <h5>Sabor Inconfundible</h5>
+                        <p>Calificación 4.9 de 5 estrellas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promos Relámpago Section -->
+    <section class="section" id="promos">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag section-tag">🔥 OFERTAS DE LA NOCHE</span>
+                <h2 class="section-title">Combos <span class="text-gradient">Relámpago</span></h2>
+                <p class="section-subtitle">Aprovecha nuestras combinaciones más pedidas con descuentos exclusivos por tiempo limitado.</p>
+            </div>
+
+            <div class="promos-grid" id="promos-container">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Carta Digital Section -->
+    <section class="section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag section-tag">📜 NUESTRA CARTA</span>
+                <h2 class="section-title">Descubre el <span class="text-gradient">Menú Completo</span></h2>
+                <p class="section-subtitle">Selecciona tus platos favoritos, personaliza tus cremas caseras y arma tu pedido al instante.</p>
+            </div>
+
+            <!-- Controls: Search & Category Tabs -->
+            <div class="menu-controls">
+                <div class="search-bar-wrap">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="menu-search-input" class="search-input" placeholder="Buscar anticuchos, salchipapa, broaster, bebidas...">
+                </div>
+
+                <div class="category-tabs" id="category-tabs">
+                    <!-- Tabs dynamically generated from data.js -->
+                </div>
+            </div>
+
+            <!-- Dishes Grid -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Products injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us / Historia Section -->
+    <section class="section about-section" id="nosotros">
+        <div class="container about-grid">
+            <div class="about-media">
+                <div class="about-image-card">
+                    <img src="assets/images/anticuchos.jpg" alt="Nuestras brasas y carbón tradicional" class="about-img">
+                </div>
+                <div class="about-badge">
+                    <div class="about-badge-num">10+</div>
+                    <div class="about-badge-txt">Años de pasión & sazón callejera</div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="badge-tag">NUESTRA HISTORIA</span>
+                <h2 class="section-title" style="margin-top: 0.5rem;">De la esquina del barrio a <span class="text-gradient">tu mesa favorita</span></h2>
+                <p style="color: var(--text-secondary); margin-bottom: 1.25rem;">
+                    "Tu Carretilla Favorita" nació del amor por la cocina nocturna de Lima: ese aroma inconfundible a carbón de leña, el chisporroteo de los anticuchos a las 8 de la noche y la alegría de una salchipapa bien servida con los amigos.
+                </p>
+                <p style="color: var(--text-secondary);">
+                    Hoy mantenemos la misma esencia tradicional pero con los más altos estándares de higiene, empaques térmicos ecológicos y carnes seleccionadas premium para que disfrutes del sabor de la carretilla como nunca antes.
+                </p>
+
+                <div class="about-features">
+                    <div class="feature-box">
+                        <h4>🔥 100% Carbón de Algarrobo</h4>
+                        <p>Ahumado profundo y sabor auténtico en cada mordisco.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>🧄 Salsas Artesanales</h4>
+                        <p>Sin preservantes: ají pollero fresco, tártara y rocoto de casa.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>📦 Empaques Térmicos</h4>
+                        <p>Tu comida llega crocante, hirviendo y sellada al 100%.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>⚡ WhatsApp Directo</h4>
+                        <p>Atención humana y seguimiento de tu orden en tiempo real.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery & Coverage Section -->
+    <section class="section" id="delivery">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag section-tag">📍 COBERTURA & HORARIOS</span>
+                <h2 class="section-title">Calcula tu <span class="text-gradient">Envío y Horarios</span></h2>
+                <p class="section-subtitle">Conoce el costo de delivery a tu zona y verifica si estamos atendiendo en este momento.</p>
+            </div>
+
+            <div class="delivery-card">
+                <!-- Zone Estimator -->
+                <div class="calc-box">
+                    <h3>🛵 Calculadora de Envío</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Selecciona tu distrito o distancia para ver el costo estimado y tiempo de entrega:</p>
+                    
+                    <select id="zone-calc-select" class="zone-selector">
+                        <!-- Populated via JS -->
+                    </select>
+
+                    <div class="zone-result-display">
+                        <div>
+                            <span style="font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; font-weight: 700;">Costo Estimado</span>
+                            <div class="price-val" id="calc-price-display">S/ 4.00</div>
+                        </div>
+                        <div style="text-align: right;">
+                            <span style="font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; font-weight: 700;">Tiempo de Entrega</span>
+                            <div style="font-size: 1.1rem; font-weight: 800; color: #FFF;" id="calc-time-display">20 - 30 min</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Schedule & Status -->
+                <div class="schedule-box">
+                    <h3>⏰ Horarios de Atención</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        <strong style="color: #FFF;">Martes a Domingo:</strong> 5:00 PM – 11:30 PM<br>
+                        <strong style="color: #FFF;">Lunes:</strong> Cerrado por mantenimiento y abastecimiento.
+                    </p>
+
+                    <div class="status-indicator-card">
+                        <div class="status-dot" id="schedule-status-dot"></div>
+                        <div>
+                            <h4 id="schedule-status-title">🟢 Abierto Ahora</h4>
+                            <p style="font-size: 0.8rem; color: var(--text-secondary);" id="schedule-status-desc">Recibiendo pedidos por WhatsApp con delivery activo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="opiniones">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag section-tag">❤️ COMUNIDAD CARRETILLERA</span>
+                <h2 class="section-title">Lo que dicen nuestros <span class="text-gradient">Comensales</span></h2>
+                <p class="section-subtitle">Nuestra mayor recompensa es verte sonreír con la boca llena de sabor.</p>
+            </div>
+
+            <div class="reviews-grid" id="reviews-container">
+                <!-- Injected via JavaScript -->
+            </div>
+
+            <div class="reviews-cta-wrap">
+                <button class="btn btn-secondary" id="open-review-modal-btn">
+                    <i class="fa-solid fa-pen-to-square"></i> ¡Dejar mi Calificación!
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag section-tag">💡 DUDAS FRECUENTES</span>
+                <h2 class="section-title">Preguntas <span class="text-gradient">Frecuentes</span></h2>
+            </div>
+
+            <div class="faq-wrap" id="faq-container">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <div class="brand-icon-wrap">🔥</div>
+                        <div class="brand-text-wrap">
+                            <span class="brand-name">Tu Carretilla <span class="text-gradient">Favorita</span></span>
+                            <span class="brand-subtitle">Brasas & Sabor Callejero</span>
+                        </div>
+                    </div>
+                    <p>
+                        Llevamos el sabor y la magia de las esquinas criollas a la comodidad de tu hogar. Calidad, abundancia y cremas ilimitadas.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://tiktok.com" target="_blank" class="social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/51987654321" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#promos">Promociones</a></li>
+                        <li><a href="#menu">Carta Digital</a></li>
+                        <li><a href="#nosotros">Nuestra Historia</a></li>
+                        <li><a href="#delivery">Zonas de Delivery</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Especialidades</h4>
+                    <ul class="footer-links">
+                        <li><a href="#menu">Anticuchos al Carbón</a></li>
+                        <li><a href="#menu">Salchipapa La Monstrua</a></li>
+                        <li><a href="#menu">El Mostrito Broaster</a></li>
+                        <li><a href="#menu">Picarones en Miel de Higo</a></li>
+                        <li><a href="#menu">Chicha Morada Natural</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Atención & Contacto</h4>
+                    <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0.5rem;">
+                        📍 Av. Las Brasas 450, Lima
+                    </p>
+                    <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0.5rem;">
+                        📞 +51 987 654 321
+                    </p>
+                    <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        ⏰ Mar - Dom: 5:00 PM - 11:30 PM
+                    </p>
+                    <button class="btn btn-whatsapp btn-sm" id="footer-whatsapp-btn" style="width: 100%;">
+                        <i class="fa-brands fa-whatsapp"></i> Chatear por WhatsApp
+                    </button>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tu Carretilla Favorita. Todos los derechos reservados. Hecho con ❤️ y pasión por el buen sabor.</p>
+                <p>📖 Libro de Reclamaciones disponible en local.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Slide-Over Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3 class="cart-drawer-title">
+                <i class="fa-solid fa-cart-shopping" style="color: var(--brand-primary);"></i> Tu Pedido
+            </h3>
+            <button class="modal-close-btn" id="close-cart-btn" aria-label="Cerrar Carrito">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="cart-items-container" id="cart-items-list">
+            <!-- Items injected via JS -->
+        </div>
+
+        <div class="cart-drawer-footer" id="cart-drawer-footer">
+            <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                <label style="font-size: 0.85rem; font-weight: 700; color: var(--text-secondary);">Zona / Tipo de Entrega:</label>
+                <select id="cart-zone-select" class="cart-input">
+                    <!-- Options populated via JS -->
+                </select>
+
+                <input type="text" id="cart-customer-name" class="cart-input" placeholder="Tu Nombre completo...">
+                <input type="text" id="cart-customer-address" class="cart-input" placeholder="Dirección de entrega y referencia...">
+                <input type="text" id="cart-customer-notes" class="cart-input" placeholder="Notas adicionales (Ej: poco ají, cambio de 50...)">
+            </div>
+
+            <div style="margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.35rem;">
+                <div class="cart-summary-row">
+                    <span>Subtotal de platos:</span>
+                    <span id="cart-subtotal">S/ 0.00</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Costo de Delivery:</span>
+                    <span id="cart-delivery-cost">S/ 0.00</span>
+                </div>
+                <div class="cart-summary-row total">
+                    <span>Total a Pagar:</span>
+                    <span id="cart-total-price" style="color: var(--brand-secondary);">S/ 0.00</span>
+                </div>
+            </div>
+
+            <button class="btn btn-whatsapp" id="checkout-whatsapp-btn" style="width: 100%; margin-top: 0.5rem;">
+                <i class="fa-brands fa-whatsapp"></i> Confirmar Pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Customization Modal (Cremas & Quantity) -->
+    <div class="modal-overlay" id="customize-modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div>
+                    <h3 id="custom-modal-title" style="font-size: 1.25rem;">Personalizar Plato</h3>
+                    <span id="custom-modal-price" style="font-weight: 800; color: var(--brand-secondary);">S/ 0.00</span>
+                </div>
+                <button class="modal-close-btn" id="close-customize-modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <div class="customization-section" id="cremas-selection-section">
+                    <h4 class="customization-title">🌶️ Elige tus Cremas de Casa (Sin costo extra)</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary);">Selecciona las salsas que deseas incluir en tu porción:</p>
+                    
+                    <div class="cremas-grid" id="cremas-checkboxes-container">
+                        <!-- Checkboxes injected via JS -->
+                    </div>
+                </div>
+
+                <div class="customization-section">
+                    <h4 class="customization-title">📝 Indicaciones Especiales</h4>
+                    <input type="text" id="custom-special-notes" class="cart-input" placeholder="Ej: Sin cebolla, papas bien doradas, etc.">
+                </div>
+
+                <div class="modal-quantity-row">
+                    <span style="font-weight: 700;">Cantidad:</span>
+                    <div class="qty-counter">
+                        <button class="qty-btn" id="modal-qty-minus">-</button>
+                        <span class="qty-val" id="modal-qty-val">1</span>
+                        <button class="qty-btn" id="modal-qty-plus">+</button>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" id="modal-add-to-cart-confirm-btn" style="width: 100%; margin-top: 0.5rem;">
+                    <i class="fa-solid fa-plus"></i> Agregar al Pedido (<span id="modal-total-btn-price">S/ 0.00</span>)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Review Modal -->
+    <div class="modal-overlay" id="review-modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div>
+                    <h3 style="font-size: 1.25rem;">¡Deja tu Opinión! ⭐</h3>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary);">Tu opinión nos ayuda a seguir mejorando cada noche.</p>
+                </div>
+                <button class="modal-close-btn" id="close-review-modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <form id="new-review-form" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div>
+                        <label style="font-size: 0.85rem; font-weight: 700;">Tu Nombre o Apodo:</label>
+                        <input type="text" id="review-input-name" class="cart-input" placeholder="Ej: Carlos Ramírez" required>
+                    </div>
+
+                    <div>
+                        <label style="font-size: 0.85rem; font-weight: 700;">¿Qué plato probaste?:</label>
+                        <input type="text" id="review-input-dish" class="cart-input" placeholder="Ej: Salchipapa La Monstrua" required>
+                    </div>
+
+                    <div>
+                        <label style="font-size: 0.85rem; font-weight: 700;">Tu Calificación:</label>
+                        <select id="review-input-rating" class="cart-input" required>
+                            <option value="5">⭐⭐⭐⭐⭐ (5 / 5 - Excelente sabor)</option>
+                            <option value="4">⭐⭐⭐⭐ (4 / 5 - Muy bueno)</option>
+                            <option value="3">⭐⭐⭐ (3 / 5 - Bueno)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label style="font-size: 0.85rem; font-weight: 700;">Tu Comentario:</label>
+                        <textarea id="review-input-comment" class="cart-input" rows="3" placeholder="Cuéntanos qué tal estuvieron las cremas, el punto de la carne o la rapidez..." required style="resize: vertical;"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+                        <i class="fa-solid fa-paper-plane"></i> Publicar Reseña
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Quick Cart Button -->
+    <button class="floating-quick-cart" id="floating-cart-btn" aria-label="Ver Carrito">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span>Ver Pedido</span>
+        <span class="cart-count" id="floating-cart-count">0</span>
+    </button>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Application Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
